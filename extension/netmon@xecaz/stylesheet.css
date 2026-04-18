@@ -1,0 +1,68 @@
+/* Panel indicator */
+.netmon-panel-label {
+    font-family: 'JetBrains Mono', 'Fira Code', 'Source Code Pro', monospace;
+    font-size: 11px;
+    color: #e0e0e0;
+    padding: 0 8px;
+}
+
+/* Desktop overlay container */
+.netmon-overlay {
+    background-color: rgba(0, 0, 0, 0.55);
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin: 10px;
+}
+
+/* Individual log/connection lines */
+.netmon-line {
+    font-family: 'JetBrains Mono', 'Fira Code', 'Source Code Pro', monospace;
+    font-size: 11px;
+    color: #cccccc;
+}
+
+.netmon-line-open {
+    font-family: 'JetBrains Mono', 'Fira Code', 'Source Code Pro', monospace;
+    font-size: 11px;
+    color: #4ec94e;
+}
+
+.netmon-line-close {
+    font-family: 'JetBrains Mono', 'Fira Code', 'Source Code Pro', monospace;
+    font-size: 11px;
+    color: #e05555;
+}
+
+/* Header line in overlay */
+.netmon-header {
+    font-family: 'JetBrains Mono', 'Fira Code', 'Source Code Pro', monospace;
+    font-size: 12px;
+    font-weight: bold;
+    color: #88aaff;
+    margin-bottom: 2px;
+}
+
+/* Column header */
+.netmon-col-header {
+    font-family: 'JetBrains Mono', 'Fira Code', 'Source Code Pro', monospace;
+    font-size: 10px;
+    color: #777777;
+    margin-bottom: 2px;
+}
+
+/* Separator */
+.netmon-separator {
+    font-family: 'JetBrains Mono', 'Fira Code', 'Source Code Pro', monospace;
+    font-size: 10px;
+    color: #555555;
+    margin-top: 4px;
+    margin-bottom: 2px;
+}
+
+/* Offline indicator */
+.netmon-offline {
+    font-family: 'JetBrains Mono', 'Fira Code', 'Source Code Pro', monospace;
+    font-size: 11px;
+    color: #888888;
+    font-style: italic;
+}

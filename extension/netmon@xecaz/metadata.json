@@ -1,0 +1,8 @@
+{
+    "uuid": "netmon@xecaz",
+    "name": "Network Monitor",
+    "description": "Real-time network connection monitor with panel indicator and desktop overlay",
+    "shell-version": ["45", "46", "47", "48"],
+    "version": 1,
+    "url": ""
+}
