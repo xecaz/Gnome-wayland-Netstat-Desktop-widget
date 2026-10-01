@@ -913,11 +913,11 @@ int main(int argc, char **argv) {
 
     fprintf(stderr, "netmond: shutting down\n");
 
-    /* signal DNS threads to exit */
+    /* Don't join the DNS threads: one can sit in getnameinfo() until the
+     * resolver times out (network/VPN going down at logout), which made
+     * systemd wait 90s and SIGKILL us. They own nothing that needs cleanup,
+     * so returning from main ends them with the process. */
     g_running = 0;
-    pthread_cond_broadcast(&g_dns_cond);
-    for (int i = 0; i < DNS_THREADS; i++)
-        pthread_join(g_dns_threads[i], NULL);
 
     /* cleanup */
     close(srv_fd);
